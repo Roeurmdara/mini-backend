@@ -3,7 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/Movie-App-main.iml" filepath="$PROJECT_DIR$/.idea/Movie-App-main.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/modules/TMDB-Movie-App.main.iml" filepath="$PROJECT_DIR$/.idea/modules/TMDB-Movie-App.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Movie-App.main.iml" filepath="$PROJECT_DIR$/.idea/modules/Movie-App.main.iml" />
     </modules>
   </component>
 </project>
